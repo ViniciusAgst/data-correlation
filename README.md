@@ -1,4 +1,4 @@
-Scripts para fazer a comparação dos dados usando Python, use-os para fiz de entender como foram feito os tratamentos dos dados.
+Scripts para fazer a comparação dos dados usando Python, use-os para fim de entender como foram feito os tratamentos dos dados.
 
 ```txt
 pandas
